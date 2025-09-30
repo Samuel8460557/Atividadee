@@ -1,0 +1,37 @@
+
+
+.box {
+  width: 220px;
+  height: 160px;
+  padding: 10px;
+  font-weight: bold;
+  color: #000000;
+  position: absolute;
+}
+
+/* BOX1 */
+.box1 {
+  background: #3900d4;              
+  border: 5px solid black;           
+  top: 50px;
+  left: 50px;
+  overflow: hidden;                 
+  z-index: 1;                        
+}
+
+.box2 {
+  background: #4df3ff;               
+  border: 6px dashed blue;           
+  top: 120px;
+  left: 130px;
+  z-index: 2;                        
+}
+
+.box3 {
+  background: #ffe44d;               
+  border: 8px dashed purple;        
+  top: 200px;
+  left: 10px;
+  overflow: auto;                   
+  z-index: 3;                       
+}
