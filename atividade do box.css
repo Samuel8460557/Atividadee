@@ -1,0 +1,44 @@
+body {
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+}
+
+/* Estilo padrão das caixas */
+.box {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  font-weight: bold;
+  padding: 5px;
+}
+
+/* Box1 - vermelho */
+.box1 {
+  background: red;
+  top: 100px;
+  left: 250px;
+  z-index: 2;
+}
+
+/* Box2 - rosa */
+.box2 {
+  background: pink;
+  top: 200px;
+  left: 350px;
+  z-index: 1;
+}
+
+/* Box3 - verde */
+.box3 {
+  background: green;
+  top: 50px;
+  left: 150px;
+  z-index: 3;
+}
